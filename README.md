@@ -16,7 +16,7 @@ This is a Laravel 12 project for managing a list of products with advanced DataT
  
 ## Main Steps for barcode and datatable
 
-// composer require picqer/php-barcode-generator
+|| composer require picqer/php-barcode-generator
 // file: app/Helper/BarcodeHelper 
 // composer require yajra/laravel-datatables-oracle
 // composer require yajra/laravel-datatables-buttons:"^12.0"
